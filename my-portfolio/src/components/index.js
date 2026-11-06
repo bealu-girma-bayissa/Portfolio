@@ -1,0 +1,9 @@
+// Export all components from a central location
+export { default as Navbar } from './Navbar';
+export { default as Footer } from './Footer';
+export { default as Button } from './Button';
+export { default as SectionHeading } from './SectionHeading';
+export { default as ProjectCard } from './ProjectCard';
+export { default as SkillCard } from './SkillCard';
+export { default as SocialLinks } from './SocialLinks';
+export { default as AnimatedSection } from './AnimatedSection';

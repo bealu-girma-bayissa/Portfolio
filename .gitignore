@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# Build outputs & production artifacts
+dist/
+dist-ssr/
+**/dist/
+build/
+out/
+.cache/
+.vite/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor & IDE configurations
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Office & project document files
+*.docx
+*.xlsx
+*.pptx
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Temporary & backup files
+*.tmp
+*.bak
+
+# Markdown files (ignore internal reports/checklists except README)
+*.md
+**/*.md
+!README.md
+!**/README.md
+!readme.md
+!**/readme.md
