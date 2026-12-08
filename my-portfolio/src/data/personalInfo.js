@@ -1,48 +1,36 @@
 /**
- * Personal information for the portfolio owner
- * @type {{
- *   name: string,
- *   title: string,
- *   email: string,
- *   github: string,
- *   linkedin: string,
- *   location: string,
- *   shortBio: string,
- *   fullBio: string,
- *   aboutHighlights: Array<{icon: string, text: string}>,
- *   currentFocus: string[],
- *   approach: string[],
- *   phone?: string,
- * }}
+ * Public profile information for the portfolio owner.
+ * Keep this file limited to details that are accurate and approved for publication.
  */
 export const personalInfo = {
   name: "Bealu Girma",
-  title: "5th Year Student",
+  title: "Software Engineering Student",
   avatar: "/images/profile.png",
   email: "mailto:gbealu94@gmail.com",
-  phone: "+251 991 65 10 65",
   github: "https://github.com/bealu-girma-bayissa",
-  linkedin: "https://linkedin.com/in/alexjohnson",
+  // Add the owner's real LinkedIn profile URL when it is confirmed.
+  linkedin: "",
   location: "Ethiopia",
-  shortBio: "Passionate in Data Science and Website Development.",
-  fullBio: "5th Year Software Engineering Student focused on Data Science, Machine Learning, and Full-Stack Web Development, passionate about solving real-world problems using data.",
+  shortBio:
+    "Software engineering student at Haramaya University interested in building useful, reliable software.",
+  fullBio:
+    "I am a Software Engineering student at Haramaya University. I enjoy building practical software projects, learning modern web technologies, and solving real-world problems through software development.",
   aboutHighlights: [
-    { icon: "🎓", text: "5th Year Software Engineering Student" },
-    { icon: "📊", text: "Focused on Data Science & Machine Learning" },
-    { icon: "🌐", text: "Interested in Full-Stack Web Development" },
-    { icon: "🧠", text: "Passionate about solving real-world problems using data" },
+    { icon: "🎓", text: "Software Engineering student at Haramaya University" },
+    { icon: "💻", text: "Interested in frontend and backend development" },
+    { icon: "🛠️", text: "Learning through practical software projects" },
     { icon: "📍", text: "Based in Ethiopia" },
   ],
   currentFocus: [
-    "Building scalable software systems",
-    "Learning machine learning workflows",
-    "Improving data visualization skills",
-    "Developing real-world projects using Python",
+    "Building practical web applications",
+    "Improving React and frontend development skills",
+    "Developing backend applications with Python and Django",
+    "Strengthening software engineering fundamentals",
   ],
   approach: [
-    "Building scalable software systems",
-    "Learning machine learning workflows",
-    "Improving data visualization skills",
-    "Developing real-world projects using Python",
+    "Learn concepts through practical implementation",
+    "Write maintainable and understandable code",
+    "Build software that addresses real user needs",
+    "Improve through testing and feedback",
   ],
 };
